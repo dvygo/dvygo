@@ -20,8 +20,15 @@ I work on trading systems: market data, order execution and risk, and the resear
   <img src="https://img.shields.io/badge/PostgreSQL-30363D?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/ClickHouse-30363D?style=flat-square&logo=clickhouse&logoColor=FFCC01" alt="ClickHouse" />
   <img src="https://img.shields.io/badge/Kafka-30363D?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Redpanda-30363D?style=flat-square" alt="Redpanda" />
   <img src="https://img.shields.io/badge/Jupyter-30363D?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Linux-30363D?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Rails-30363D?style=flat-square" alt="AI Rails" />
+  <img src="https://img.shields.io/badge/AI%20Auditing%20Rails-30363D?style=flat-square" alt="AI Auditing Rails" />
+  <img src="https://img.shields.io/badge/LLMOps-30363D?style=flat-square" alt="LLMOps" />
 </p>
 
 ### Activity
