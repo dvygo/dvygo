@@ -6,6 +6,8 @@
 
 I work on trading systems: market data, order execution and risk, and the research around them. Most of it lives in private repos.
 
+Yes, most of my public repos are forks. That is on purpose: each one carries a branch of mine on its way upstream (or already merged). I fork to contribute, not to collect.
+
 ### Stack
 
 <p align="center">
